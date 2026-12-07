@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liga Kampung — Street Soccer 5v5</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0c120e;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+  }
+  canvas {
+    width: min(100vw, calc(100vh * 1280 / 720));
+    height: min(100vh, calc(100vw * 720 / 1280));
+    background: #2E8B47;
+    display: block;
+    touch-action: none;
+    outline: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" tabindex="0"></canvas>
+<noscript>Liga Kampung butuh JavaScript untuk jalan.</noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
